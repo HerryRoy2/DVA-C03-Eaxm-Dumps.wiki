@@ -14,7 +14,7 @@ The certification's objective is to verify your knowledge in a variety of key ar
 
 You will acquire all the knowledge and skills necessary to meet the domain expectations as you move along the learning path, developing a thorough grasp of every subject.
 
-## WS Developer Lab Challenges
+## AWS Developer Lab Challenges
 
 **Working in the AWS console is the best method to get ready for an AWS certification!**
 
